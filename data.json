@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:08:51+00:00",
+  "generated_at": "2026-11-30T07:06:53+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,31 +288,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2611.34944v1",
-        "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "AnyCam: Anything Can Represent Camera for Video Generation",
-        "date": "2026-11-25",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34944v1",
-        "summary": "Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguous in monocular video, or on explicit geometry such as warped point clouds or depth, which breaks down under large viewpoint changes. We present AnyCam, a method that represents the camera with an anch",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2611.34943v1",
+        "id": "http://arxiv.org/abs/2611.37957v1",
         "category": "research",
         "subcategory": "Agentes e arquitetura",
-        "title": "Tracking Any Point with Agentic Visual Reasoning",
-        "date": "2026-11-25",
+        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "date": "2026-11-27",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34943v1",
-        "summary": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical surface point across observations, even when appearance changes or the point disappears and later reappears. In this paper, we introduce AgenTAP, a VLM-based agent that directly predic",
+        "url": "http://arxiv.org/abs/2611.37957v1",
+        "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfa",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -322,31 +305,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2611.34942v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
-        "date": "2026-11-25",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34942v1",
-        "summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mismatch in channel models. Models trained only on an AWGN channel achieve low bit error rates (BERs) under matched conditions but degrade severely on Rayleigh fading with practical f",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2611.34941v1",
+        "id": "http://arxiv.org/abs/2611.37956v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "Improving and Expanding Video Editing Capabilities Without Videos",
-        "date": "2026-11-25",
+        "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+        "date": "2026-11-27",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34941v1",
-        "summary": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural chan",
+        "url": "http://arxiv.org/abs/2611.37956v1",
+        "summary": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without regard to the pixel footprint or the frame rate. Exact Volumetric Ellipsoid Rendering (EVER) removes the first two approximations for static scenes, but it requires a ray tracer, an",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -356,14 +322,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2611.34940v1",
+        "id": "http://arxiv.org/abs/2611.37955v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
-        "date": "2026-11-25",
+        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+        "date": "2026-11-27",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34940v1",
-        "summary": "We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader. This proxy disentangles canonical geometry and reflectance attributes, rapidly rasterizing deformed Gaussians into view- and motion-consistent PBR buffers. Conditioned on these buffers, o",
+        "url": "http://arxiv.org/abs/2611.37955v1",
+        "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observatio",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -373,14 +339,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2611.34939v1",
+        "id": "http://arxiv.org/abs/2611.37954v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "A Mesh for Every Moment",
-        "date": "2026-11-25",
+        "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+        "date": "2026-11-27",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34939v1",
-        "summary": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground masks, and all of them recover meshes by TSDF fusion or Poisson reconstruction, whose fixed grids limit the detail they can capture. At the core of MEMO is a per-Gaussian motion model i",
+        "url": "http://arxiv.org/abs/2611.37954v1",
+        "summary": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and therefore forecast only the visible part of an object's surface. We introduce the task of full-surface 3D point-track forecasting: predicting the future 3D tracks of every point on an obj",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -390,14 +356,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2611.34938v1",
+        "id": "http://arxiv.org/abs/2611.37953v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "Tokenisation is not in APX",
-        "date": "2026-11-25",
+        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+        "date": "2026-11-27",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34938v1",
-        "summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets. We further show that, even over unary alphabets, direct tokenisation is APX-hard, and thus admits no polynomial-time approximation",
+        "url": "http://arxiv.org/abs/2611.37953v1",
+        "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -407,14 +373,48 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2611.34935v1",
+        "id": "http://arxiv.org/abs/2611.37952v1",
         "category": "research",
-        "subcategory": "Modelos de linguagem",
-        "title": "Can image generation help visual reasoning? An empirical study",
-        "date": "2026-11-25",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Native Position Reindexing for Sparse Attention",
+        "date": "2026-11-27",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2611.34935v1",
-        "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten tasks. Two unified models, BAGEL and Janus-Pro-7B, each lose accuracy on eight tasks. On VSTAR, addi",
+        "url": "http://arxiv.org/abs/2611.37952v1",
+        "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make po",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2611.37948v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+        "date": "2026-11-27",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37948v1",
+        "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present CogACT2, a deliberately simple VLA model for generalist robot manipulation. Our model combines a visi",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2611.37947v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Agnostic Online Learning with Reliable Abstention",
+        "date": "2026-11-27",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2611.37947v1",
+        "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may abstain without penalty on adversarial injections. The learner's goal is to make few total misclassifications and few abstentions on i.i.d. instances. This model lies between classical statistical learning, governed by the",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 212.851 estrelas",
+        "title": "firecrawl/firecrawl — 213.183 estrelas",
         "date": "2026-11-29",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 201.349 estrelas",
+        "title": "DietrichGebert/ponytail — 201.675 estrelas",
         "date": "2026-11-22",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.420 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.432 estrelas",
         "date": "2026-11-29",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 31.872 estrelas",
+        "title": "hypit-ai/hypit — 31.906 estrelas",
         "date": "2026-11-25",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1104,8 +1104,8 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 24.640 estrelas",
-        "date": "2026-11-29",
+        "title": "lexmount/moli — 24.674 estrelas",
+        "date": "2026-11-30",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
         "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
@@ -1122,8 +1122,8 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 22.731 estrelas",
-        "date": "2026-11-29",
+        "title": "xerj-org/xerj — 22.810 estrelas",
+        "date": "2026-11-30",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
         "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
@@ -1141,7 +1141,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 1.158.850 downloads",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
@@ -1159,7 +1159,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 619.506 downloads",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 6.",
@@ -1177,7 +1177,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT — 548.512 downloads",
-        "date": "2026-11-29",
+        "date": "2026-11-30",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 32.",
@@ -1303,6 +1303,6 @@
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-11-29T20:08:51+00:00"
+    "at": "2026-11-30T07:06:53+00:00"
   }
 }
