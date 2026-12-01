@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:06:53+00:00",
+  "generated_at": "2026-12-01T01:27:53+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,11 +1032,11 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 213.183 estrelas",
-        "date": "2026-11-29",
+        "title": "firecrawl/firecrawl — 213.791 estrelas",
+        "date": "2026-11-30",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
-        "summary": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
         "tags": [
           "GitHub",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 201.675 estrelas",
+        "title": "DietrichGebert/ponytail — 202.291 estrelas",
         "date": "2026-11-22",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,8 +1068,8 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.432 estrelas",
-        "date": "2026-11-29",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.452 estrelas",
+        "date": "2026-12-01",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
@@ -1086,8 +1086,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 31.906 estrelas",
-        "date": "2026-11-25",
+        "title": "hypit-ai/hypit — 31.955 estrelas",
+        "date": "2026-11-30",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1104,8 +1104,8 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 24.674 estrelas",
-        "date": "2026-11-30",
+        "title": "lexmount/moli — 24.737 estrelas",
+        "date": "2026-12-01",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
         "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
@@ -1122,8 +1122,8 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 22.810 estrelas",
-        "date": "2026-11-30",
+        "title": "xerj-org/xerj — 22.989 estrelas",
+        "date": "2026-12-01",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
         "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
@@ -1140,8 +1140,8 @@
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 1.158.850 downloads",
-        "date": "2026-11-30",
+        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 1.099.981 downloads",
+        "date": "2026-12-01",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
@@ -1158,8 +1158,8 @@
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 619.506 downloads",
-        "date": "2026-11-30",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 620.716 downloads",
+        "date": "2026-12-01",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 6.",
@@ -1176,8 +1176,8 @@
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT — 548.512 downloads",
-        "date": "2026-11-30",
+        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT — 509.266 downloads",
+        "date": "2026-12-01",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 32.",
@@ -1191,14 +1191,68 @@
         "signal_type": "Hugging Face"
       },
       {
-        "id": "https://news.ycombinator.com/item?id=50685928",
+        "id": "https://darkvectorcognition.ai/mergelock/",
         "category": "trends",
         "subcategory": "Discussões de builders",
-        "title": "Ask HN: LeCunian vs. Hintonian schools of thought in AI?",
-        "date": "2026-11-29",
+        "title": "Show HN: MergeLock – Zero-LLM PR gate that blocks coding-agent test sabotage",
+        "date": "2026-11-30",
         "source": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50685928",
-        "summary": "Discussão recente com 1 pontos e 1 comentários.",
+        "url": "https://darkvectorcognition.ai/mergelock/",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://github.com/vicotrbb/cubebot",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+        "date": "2026-11-30",
+        "source": "Hacker News",
+        "url": "https://github.com/vicotrbb/cubebot",
+        "summary": "Discussão recente com 2 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://news.ycombinator.com/item?id=50701847",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
+        "date": "2026-11-30",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50701847",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://github.com/dualverse-ai/pocketrl",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71",
+        "date": "2026-11-30",
+        "source": "Hacker News",
+        "url": "https://github.com/dualverse-ai/pocketrl",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1243,66 +1297,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://news.ycombinator.com/item?id=50671974",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it?",
-        "date": "2026-11-27",
-        "source": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50671974",
-        "summary": "Discussão recente com 8 pontos e 5 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://civ-bot.varchas.fyi/",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: GPT Plays Civilization",
-        "date": "2026-11-27",
-        "source": "Hacker News",
-        "url": "https://civ-bot.varchas.fyi/",
-        "summary": "Discussão recente com 2 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/legend-of-alan/ghostmode",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
-        "date": "2026-11-27",
-        "source": "Hacker News",
-        "url": "https://github.com/legend-of-alan/ghostmode",
-        "summary": "Discussão recente com 3 pontos e 4 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-11-30T07:06:53+00:00"
+    "at": "2026-12-01T01:27:53+00:00"
   }
 }
