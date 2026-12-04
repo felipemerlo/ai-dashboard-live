@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:38:24+00:00",
+  "generated_at": "2026-12-04T07:38:14+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -279,142 +279,6 @@
         "source": "arXiv",
         "url": "http://arxiv.org/abs/2605.21482v1",
         "summary": "Deep research, in which an agent searches the open web, collects evidence, and derives an answer through extended reasoning, is a prominent use case for frontier language models. Frontier deep research products score high on existing benchmarks, making it difficult to distinguish their capabilities from current evaluation data alone. We introduce DeepWeb-Bench, a deep research benchmark that is substantially harder than existing benchmarks for the current frontier. Difficulty comes from three pr",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04361v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04361v1",
-        "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through p",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04359v1",
-        "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04359v1",
-        "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduc",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04357v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "Grounded Policy Learning for Computer Use Agents",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04357v1",
-        "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previou",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04356v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04356v1",
-        "summary": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with feed-forward geometry transformers. However, they either ignore the fact that views from the same panorama share an optical center and have fixed relative rotations, or exploit it only before optimizatio",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04354v1",
-        "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "Rover: Interaction-Preserving Video Reshooting",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04354v1",
-        "summary": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a pretrained video generator through ObjAlive, a collection of 13.5K filtered videos produced via image",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04353v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04353v1",
-        "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the well-known semidefinite program (SDP) framework into an explicit recursive form, and introduce a key th",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04350v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04350v1",
-        "summary": "Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bounds, camera poses and depth are provided, and budgets omit in-place rotation or planning time. However, in deployment, how a method spends its time matters as much as how it selects views. We introduce ActiveBench, a simulation benchmark with unknown scene bounds, explicit sensing contracts, dynamic d",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.04349v1",
-        "category": "research",
-        "subcategory": "Modelos de linguagem",
-        "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-        "date": "2026-12-02",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.04349v1",
-        "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improve",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,8 +896,8 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 215.646 estrelas",
-        "date": "2026-12-02",
+        "title": "firecrawl/firecrawl — 216.505 estrelas",
+        "date": "2026-12-04",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
         "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -1050,7 +914,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 203.809 estrelas",
+        "title": "DietrichGebert/ponytail — 204.448 estrelas",
         "date": "2026-11-22",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +932,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.499 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.514 estrelas",
         "date": "2026-12-02",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1086,8 +950,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 32.215 estrelas",
-        "date": "2026-12-02",
+        "title": "hypit-ai/hypit — 32.357 estrelas",
+        "date": "2026-12-03",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1104,8 +968,8 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 24.829 estrelas",
-        "date": "2026-12-03",
+        "title": "lexmount/moli — 24.864 estrelas",
+        "date": "2026-12-04",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
         "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
@@ -1122,8 +986,8 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 23.441 estrelas",
-        "date": "2026-12-03",
+        "title": "xerj-org/xerj — 23.636 estrelas",
+        "date": "2026-12-04",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
         "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
@@ -1140,8 +1004,8 @@
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 983.388 downloads",
-        "date": "2026-12-03",
+        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 925.288 downloads",
+        "date": "2026-12-04",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
@@ -1158,11 +1022,11 @@
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 624.651 downloads",
-        "date": "2026-12-03",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 626.386 downloads",
+        "date": "2026-12-04",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 9.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 11.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1176,8 +1040,8 @@
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT — 431.401 downloads",
-        "date": "2026-12-03",
+        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT — 393.398 downloads",
+        "date": "2026-12-04",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 24.",
@@ -1189,6 +1053,24 @@
         "credibility": "medium",
         "deleted": false,
         "signal_type": "Hugging Face"
+      },
+      {
+        "id": "https://drawsolve.com/blog/building-with-ai",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "I quit big tech to build with AI",
+        "date": "2026-12-04",
+        "source": "Hacker News",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "summary": "Discussão recente com 458 pontos e 245 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "medium",
+        "deleted": false,
+        "signal_type": "Hacker News"
       },
       {
         "id": "https://getresident.app",
@@ -1279,30 +1161,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/ai-agenticlife/canary",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)",
-        "date": "2026-12-01",
-        "source": "Hacker News",
-        "url": "https://github.com/ai-agenticlife/canary",
-        "summary": "Discussão recente com 3 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
-    "added": 23,
-    "at": "2026-12-03T06:38:24+00:00"
+    "added": 15,
+    "at": "2026-12-04T07:38:14+00:00"
   }
 }
