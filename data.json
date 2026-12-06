@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:05:24+00:00",
+  "generated_at": "2026-12-06T06:36:08+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 217.175 estrelas",
+        "title": "firecrawl/firecrawl — 217.325 estrelas",
         "date": "2026-12-05",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 205.342 estrelas",
+        "title": "DietrichGebert/ponytail — 205.552 estrelas",
         "date": "2026-11-22",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.535 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.537 estrelas",
         "date": "2026-12-05",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 32.489 estrelas",
+        "title": "hypit-ai/hypit — 32.530 estrelas",
         "date": "2026-12-05",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1101,14 +1101,14 @@
         "signal_type": "GitHub"
       },
       {
-        "id": "https://github.com/lexmount/moli",
+        "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 24.917 estrelas",
-        "date": "2026-12-05",
+        "title": "xerj-org/xerj — 24.977 estrelas",
+        "date": "2026-12-06",
         "source": "GitHub",
-        "url": "https://github.com/lexmount/moli",
-        "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
+        "url": "https://github.com/xerj-org/xerj",
+        "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
         "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
         "tags": [
           "GitHub",
@@ -1119,14 +1119,14 @@
         "signal_type": "GitHub"
       },
       {
-        "id": "https://github.com/xerj-org/xerj",
+        "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 23.957 estrelas",
-        "date": "2026-12-05",
+        "title": "lexmount/moli — 24.925 estrelas",
+        "date": "2026-12-06",
         "source": "GitHub",
-        "url": "https://github.com/xerj-org/xerj",
-        "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+        "url": "https://github.com/lexmount/moli",
+        "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
         "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
         "tags": [
           "GitHub",
@@ -1141,7 +1141,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 808.791 downloads",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
@@ -1159,7 +1159,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 635.242 downloads",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 14.",
@@ -1177,7 +1177,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT — 337.525 downloads",
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 24.",
@@ -1198,7 +1198,7 @@
         "date": "2026-12-04",
         "source": "Hacker News",
         "url": "https://drawsolve.com/blog/building-with-ai",
-        "summary": "Discussão recente com 862 pontos e 479 comentários.",
+        "summary": "Discussão recente com 872 pontos e 484 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1245,6 +1245,24 @@
         "signal_type": "Hacker News"
       },
       {
+        "id": "https://dial.rootatlas.dev/",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: Dial AI Coding Agent",
+        "date": "2026-12-01",
+        "source": "Hacker News",
+        "url": "https://dial.rootatlas.dev/",
+        "summary": "Discussão recente com 4 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
         "id": "https://pypi.org/project/llm-security-pipeline/",
         "category": "trends",
         "subcategory": "Discussões de builders",
@@ -1279,30 +1297,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/llmsyscore/llm-systems-manager",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: LLM Systems Manager – I built this to tune, manage, monitor local LLMs",
-        "date": "2026-12-01",
-        "source": "Hacker News",
-        "url": "https://github.com/llmsyscore/llm-systems-manager",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-05T20:05:24+00:00"
+    "at": "2026-12-06T06:36:08+00:00"
   }
 }
