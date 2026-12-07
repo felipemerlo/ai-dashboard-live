@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:04:20+00:00",
+  "generated_at": "2026-12-07T07:05:36+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,14 +288,65 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.06322v1",
+        "id": "http://arxiv.org/abs/2612.07985v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+        "date": "2026-12-04",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.07985v1",
+        "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inducti",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07984v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+        "date": "2026-12-04",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.07984v1",
+        "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinat",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07983v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+        "date": "2026-12-04",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.07983v1",
+        "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monoc",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07981v1",
         "category": "research",
         "subcategory": "Agentes e arquitetura",
-        "title": "Agentic Geometric Perception",
-        "date": "2026-12-03",
+        "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+        "date": "2026-12-04",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06322v1",
-        "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio",
+        "url": "http://arxiv.org/abs/2612.07981v1",
+        "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded s",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -305,14 +356,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.06321v1",
+        "id": "http://arxiv.org/abs/2612.07980v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "Linear? Representation? Hypothesis?",
-        "date": "2026-12-03",
+        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+        "date": "2026-12-04",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06321v1",
-        "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH provide evidence for the same claim and when they address different questions. The evidence broadly s",
+        "url": "http://arxiv.org/abs/2612.07980v1",
+        "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -322,82 +373,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.06320v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-        "date": "2026-12-03",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06320v1",
-        "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal resolution and illumination robustness; however, visual-only modalities remain inherently vulnerable to occluded or out-of-frame body parts. Conversely, inertial measurement units (IMUs) provide motion c",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.06319v1",
-        "category": "research",
-        "subcategory": "Modelos de linguagem",
-        "title": "Learning to Learn Experiential Knowledge",
-        "date": "2026-12-03",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06319v1",
-        "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures that are salient for reuse, and instead record task-specific details that do not generalize to future",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.06318v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "date": "2026-12-03",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06318v1",
-        "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framewo",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.06316v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-        "date": "2026-12-03",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06316v1",
-        "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, traje",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.06315v1",
+        "id": "http://arxiv.org/abs/2612.07976v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-        "date": "2026-12-03",
+        "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+        "date": "2026-12-04",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06315v1",
-        "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\\times4096$ poses substantial spatial-conditioning and attention-memory bottlenecks. We introduce ControlEarth, a framework for direct 4K EO image generation guid",
+        "url": "http://arxiv.org/abs/2612.07976v1",
+        "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from genera",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -407,14 +390,31 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.06314v1",
+        "id": "http://arxiv.org/abs/2612.07968v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
-        "date": "2026-12-03",
+        "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+        "date": "2026-12-04",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.06314v1",
-        "summary": "Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while the cost of computing self-attention scores in a diffusion transformer (DiT) grows quadratically with token count. We introduce ScaleTok, a continuous visual tokenizer that decouples latent sequence length from the patch grid. Its Continuous Aspect-Aware Positional Embeddings (CAPE) crop a shared coor",
+        "url": "http://arxiv.org/abs/2612.07968v1",
+        "summary": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target? We introduce Quality-Conditional Set Intervention (QCSI), defining source reliability as the signed fidelity gain of physical deletion and regeneration paired with an absolute feasibility certificate, tested via four falsifiable contracts.",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.07966v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "A Simple World Action Model",
+        "date": "2026-12-04",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.07966v1",
+        "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fas",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1029,119 +1029,11 @@
         "signal_type": "Hacker News"
       },
       {
-        "id": "https://github.com/firecrawl/firecrawl",
-        "category": "trends",
-        "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 217.529 estrelas",
-        "date": "2026-12-05",
-        "source": "GitHub",
-        "url": "https://github.com/firecrawl/firecrawl",
-        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/DietrichGebert/ponytail",
-        "category": "trends",
-        "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 205.873 estrelas",
-        "date": "2026-11-22",
-        "source": "GitHub",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.547 estrelas",
-        "date": "2026-12-06",
-        "source": "GitHub",
-        "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
-        "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/hypit-ai/hypit",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 32.592 estrelas",
-        "date": "2026-12-05",
-        "source": "GitHub",
-        "url": "https://github.com/hypit-ai/hypit",
-        "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/xerj-org/xerj",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 25.106 estrelas",
-        "date": "2026-12-06",
-        "source": "GitHub",
-        "url": "https://github.com/xerj-org/xerj",
-        "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/lexmount/moli",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 24.950 estrelas",
-        "date": "2026-12-06",
-        "source": "GitHub",
-        "url": "https://github.com/lexmount/moli",
-        "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 750.069 downloads",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
@@ -1159,10 +1051,10 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 635.744 downloads",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 14.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 15.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1177,7 +1069,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT — 308.340 downloads",
-        "date": "2026-12-06",
+        "date": "2026-12-07",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 24.",
@@ -1191,6 +1083,24 @@
         "signal_type": "Hugging Face"
       },
       {
+        "id": "https://news.ycombinator.com/item?id=50787779",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Ask HN: Any Prompt Injection?",
+        "date": "2026-12-06",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50787779",
+        "summary": "Discussão recente com 5 pontos e 2 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
         "id": "https://drawsolve.com/blog/building-with-ai",
         "category": "trends",
         "subcategory": "Discussões de builders",
@@ -1198,7 +1108,7 @@
         "date": "2026-12-04",
         "source": "Hacker News",
         "url": "https://drawsolve.com/blog/building-with-ai",
-        "summary": "Discussão recente com 875 pontos e 492 comentários.",
+        "summary": "Discussão recente com 879 pontos e 494 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1279,30 +1189,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/llmsyscore/llm-systems-manager",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: LLM Systems Manager – I built this to tune, manage, monitor local LLMs",
-        "date": "2026-12-01",
-        "source": "Hacker News",
-        "url": "https://github.com/llmsyscore/llm-systems-manager",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
-    "added": 23,
-    "at": "2026-12-06T20:04:20+00:00"
+    "added": 17,
+    "at": "2026-12-07T07:05:36+00:00"
   }
 }
