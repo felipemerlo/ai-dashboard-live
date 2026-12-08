@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:35:56+00:00",
+  "generated_at": "2026-12-08T17:54:05+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,31 +288,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.07985v1",
-        "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-        "date": "2026-12-04",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07985v1",
-        "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inducti",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.07984v1",
+        "id": "http://arxiv.org/abs/2612.11716v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-        "date": "2026-12-04",
+        "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+        "date": "2026-12-07",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07984v1",
-        "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final predictive behavior from its partial training trajectory. We represent models through function coordinat",
+        "url": "http://arxiv.org/abs/2612.11716v1",
+        "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-condi",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -322,14 +305,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.07983v1",
+        "id": "http://arxiv.org/abs/2612.11717v1",
         "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
-        "date": "2026-12-04",
+        "subcategory": "Pesquisa aplicada",
+        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+        "date": "2026-12-07",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07983v1",
-        "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a training-free framework that combines complementary priors from pretrained 3D object generation and monoc",
+        "url": "http://arxiv.org/abs/2612.11717v1",
+        "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -339,14 +322,31 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.07981v1",
+        "id": "http://arxiv.org/abs/2612.11715v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "LoopViM: Looped Visual Memory Transformer",
+        "date": "2026-12-07",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.11715v1",
+        "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteratio",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.11712v1",
         "category": "research",
         "subcategory": "Agentes e arquitetura",
-        "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
-        "date": "2026-12-04",
+        "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+        "date": "2026-12-07",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07981v1",
-        "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. The model receives no task-type labels and must operate under strict sequential access and bounded s",
+        "url": "http://arxiv.org/abs/2612.11712v1",
+        "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bri",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -356,14 +356,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.07980v1",
+        "id": "http://arxiv.org/abs/2612.11711v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-        "date": "2026-12-04",
+        "title": "Action Decision Models for Computer Use",
+        "date": "2026-12-07",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07980v1",
-        "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
+        "url": "http://arxiv.org/abs/2612.11711v1",
+        "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with loca",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -373,14 +373,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.07976v1",
+        "id": "http://arxiv.org/abs/2612.11710v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
-        "date": "2026-12-04",
+        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+        "date": "2026-12-07",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07976v1",
-        "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in frozen world models. After each generated chunk, Re-Aim estimates the realized camera pose from genera",
+        "url": "http://arxiv.org/abs/2612.11710v1",
+        "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation.",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -390,14 +390,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.07968v1",
+        "id": "http://arxiv.org/abs/2612.11709v1",
         "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
-        "date": "2026-12-04",
+        "subcategory": "Pesquisa aplicada",
+        "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+        "date": "2026-12-07",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07968v1",
-        "summary": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target? We introduce Quality-Conditional Set Intervention (QCSI), defining source reliability as the signed fidelity gain of physical deletion and regeneration paired with an absolute feasibility certificate, tested via four falsifiable contracts.",
+        "url": "http://arxiv.org/abs/2612.11709v1",
+        "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present W",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -407,14 +407,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.07966v1",
+        "id": "http://arxiv.org/abs/2612.11706v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "A Simple World Action Model",
-        "date": "2026-12-04",
+        "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+        "date": "2026-12-07",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.07966v1",
-        "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good pretrained visual features suffice. We introduce FAR (feature-to-action regression), a simple and fas",
+        "url": "http://arxiv.org/abs/2612.11706v1",
+        "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and vi",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 218.003 estrelas",
+        "title": "firecrawl/firecrawl — 218.289 estrelas",
         "date": "2026-12-08",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 206.650 estrelas",
+        "title": "DietrichGebert/ponytail — 207.128 estrelas",
         "date": "2026-11-22",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,8 +1068,8 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.564 estrelas",
-        "date": "2026-12-07",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.568 estrelas",
+        "date": "2026-12-08",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
@@ -1086,8 +1086,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 32.726 estrelas",
-        "date": "2026-12-07",
+        "title": "hypit-ai/hypit — 32.828 estrelas",
+        "date": "2026-12-08",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 25.654 estrelas",
+        "title": "xerj-org/xerj — 26.123 estrelas",
         "date": "2026-12-08",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
@@ -1122,8 +1122,8 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 24.972 estrelas",
-        "date": "2026-12-07",
+        "title": "lexmount/moli — 24.997 estrelas",
+        "date": "2026-12-08",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
         "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
@@ -1137,10 +1137,28 @@
         "signal_type": "GitHub"
       },
       {
+        "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
+        "category": "trends",
+        "subcategory": "Modelos e comunidade",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 639.933 downloads",
+        "date": "2026-12-08",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 19.",
+        "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
+        "tags": [
+          "Hugging Face",
+          "models"
+        ],
+        "credibility": "medium",
+        "deleted": false,
+        "signal_type": "Hugging Face"
+      },
+      {
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 692.554 downloads",
+        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 635.247 downloads",
         "date": "2026-12-08",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
@@ -1155,28 +1173,10 @@
         "signal_type": "Hugging Face"
       },
       {
-        "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "category": "trends",
-        "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 639.764 downloads",
-        "date": "2026-12-08",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 16.",
-        "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
-        "tags": [
-          "Hugging Face",
-          "models"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "Hugging Face"
-      },
-      {
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 298.112 downloads",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 299.663 downloads",
         "date": "2026-12-08",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
@@ -1216,7 +1216,7 @@
         "date": "2026-12-06",
         "source": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50787779",
-        "summary": "Discussão recente com 6 pontos e 4 comentários.",
+        "summary": "Discussão recente com 7 pontos e 5 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1234,7 +1234,7 @@
         "date": "2026-12-04",
         "source": "Hacker News",
         "url": "https://drawsolve.com/blog/building-with-ai",
-        "summary": "Discussão recente com 885 pontos e 496 comentários.",
+        "summary": "Discussão recente com 888 pontos e 500 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1303,6 +1303,6 @@
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-08T01:35:56+00:00"
+    "at": "2026-12-08T17:54:05+00:00"
   }
 }
