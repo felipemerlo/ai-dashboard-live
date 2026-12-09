@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:27:27+00:00",
+  "generated_at": "2026-12-09T20:15:45+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,14 +288,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.12945v1",
+        "id": "http://arxiv.org/abs/2612.13701v1",
         "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space",
+        "subcategory": "Agentes e arquitetura",
+        "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
         "date": "2026-12-08",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12945v1",
-        "summary": "Machine unlearning aims to reduce the influence of specified training data on a trained model without retraining it from scratch. In text-sequence unlearning, directly optimizing the forget objective can degrade performance on general tasks, particularly when multiple sequences are processed in a single pass. SORU (Subspace Orthogonal Reorganization Unlearning) is introduced as a parameter-efficient framework that extends Task Arithmetic (TA) from fixed weight-space subtraction to adaptive decou",
+        "url": "http://arxiv.org/abs/2612.13701v1",
+        "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and th",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -305,14 +305,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.12943v1",
+        "id": "http://arxiv.org/abs/2612.13700v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "SEAS: Sequential Evidence Accumulation with Anytime-Valid Stopping for Microscopic Waterfowl Down and Feather Classification",
+        "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
         "date": "2026-12-08",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12943v1",
-        "summary": "Quality grading in the down and feather industry depends on classifying waterfowl samples under the microscope. Classifying these microscopy images with a standard deep learning pipeline runs into two coupled challenges. First, image resizing discards the high-frequency detail that carries species-level information. Second, only a small subset of image regions contains diagnostic content. We present SEAS (Sequential Evidence Accumulation with anytime-valid Stopping), which reads an image in thre",
+        "url": "http://arxiv.org/abs/2612.13700v1",
+        "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content.",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -322,14 +322,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.12941v1",
+        "id": "http://arxiv.org/abs/2612.13699v1",
         "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Advancing broad learning through structured feature generation",
+        "subcategory": "Agentes e arquitetura",
+        "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
         "date": "2026-12-08",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12941v1",
-        "summary": "Deep neural networks achieve strong performance in big data scenarios, while requiring extensive iterative parameter optimization, making them inefficient and suboptimal in scarce data scenarios. Broad Learning System (BLS) has gained popularity as an efficient, effective, and incremental learning model. BLS relies on independent and identically distributed random feature generation. Although efficient, the literature has shown that this approach can lead to suboptimal and redundant representati",
+        "url": "http://arxiv.org/abs/2612.13699v1",
+        "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely untested. We introduce TWMI-Bench, a benchmark for Think-with-Multiple-Images (TWMI). It contains 1,349 hum",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -339,65 +339,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.12939v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Beyond the Calibration Window: Memory-Length-Aware State Pruning for Linear Attention",
-        "date": "2026-12-08",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12939v1",
-        "summary": "In linear attention, pruning channels from recurrent states reduces memory and decoding costs, but uniform pruning can severely degrade retrieval performance. We show that per-head capacity allocation substantially affects pruning quality and identify a limitation of Fisher importance estimates for the allocation: when measured within a finite calibration window, they underestimate the relative importance of heads whose memory lengths are long compared with the window. This calibration-window bi",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.12938v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Sharp Minimax Regret for General Classes with Unbounded Weights",
-        "date": "2026-12-08",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12938v1",
-        "summary": "In online learning, a learner sequentially predicts labels over $T$ rounds, incurring loss at each step. The \\emph{regret} measures the learner's total loss over $T$ rounds relative to the best expert from a given class. In this paper, we study the \\emph{minimax regret} with logarithmic loss for a \\textit{general class} of experts including probit function, under mild regularity conditions, but with \\textit{unbounded} $d$-dimensional weights, a regime that has received comparatively little atten",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.12935v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
-        "date": "2026-12-08",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12935v1",
-        "summary": "Subword tokenizers for end-to-end speech recognition are commonly orthographic (i.e., byte-pair- or character-based) and reused across encoder/decoder sizes, while the use of phonologically-grounded (e.g., syllable-based) units and scaling effects remain underexplored. We fine-tune German wav2vec 2.0 encoder-only CTC models on read speech (i.e., Common Voice and Spoken Wikipedia) and evaluate both regular conversational and on six atypical speech corpora. The results suggest that phonological gr",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.12933v1",
+        "id": "http://arxiv.org/abs/2612.13697v1",
         "category": "research",
         "subcategory": "Modelos de linguagem",
-        "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+        "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
         "date": "2026-12-08",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12933v1",
-        "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows",
+        "url": "http://arxiv.org/abs/2612.13697v1",
+        "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection explicit by treating camera geometry as both an input modality and a prediction target. A dedicated cam",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -407,14 +356,65 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.12932v1",
+        "id": "http://arxiv.org/abs/2612.13684v1",
         "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "VALLEY: Saddle-Free Quasi-Newton Search for Gravitational-Wave Detector Design",
+        "subcategory": "Agentes e arquitetura",
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
         "date": "2026-12-08",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.12932v1",
-        "summary": "We present VALLEY, an efficient saddle-free quasi-Newton trust-region method for stiff, non-convex, differentiable objectives. VALLEY keeps a curvature model in eigendecomposed form, refines it with symmetric rank-one (SR1) updates, and discounts outdated curvature with a forgetting mechanism. It needs only one value-and-gradient query per step. Its damped step is Newton-like along stiff directions, gradient-like along soft ones, and descends along negative curvature. We applied VALLEY, with a p",
+        "url": "http://arxiv.org/abs/2612.13684v1",
+        "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models handle interleaved speech and typed or pasted text, including code, exact identifiers, and mid-call",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13678v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+        "date": "2026-12-08",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.13678v1",
+        "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to s",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13675v1",
+        "category": "research",
+        "subcategory": "Agentes e arquitetura",
+        "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+        "date": "2026-12-08",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.13675v1",
+        "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction met",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.13673v1",
+        "category": "research",
+        "subcategory": "Agentes e arquitetura",
+        "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+        "date": "2026-12-08",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.13673v1",
+        "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask wh",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 218.434 estrelas",
+        "title": "firecrawl/firecrawl — 218.655 estrelas",
         "date": "2026-12-09",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 207.350 estrelas",
+        "title": "DietrichGebert/ponytail — 207.805 estrelas",
         "date": "2026-11-22",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,8 +1068,8 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.580 estrelas",
-        "date": "2026-12-08",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.596 estrelas",
+        "date": "2026-12-09",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
@@ -1086,8 +1086,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 32.855 estrelas",
-        "date": "2026-12-08",
+        "title": "hypit-ai/hypit — 32.973 estrelas",
+        "date": "2026-12-09",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 26.384 estrelas",
+        "title": "xerj-org/xerj — 26.706 estrelas",
         "date": "2026-12-09",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
@@ -1122,7 +1122,7 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 25.001 estrelas",
+        "title": "lexmount/moli — 25.028 estrelas",
         "date": "2026-12-09",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
@@ -1140,11 +1140,11 @@
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 639.933 downloads",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 645.037 downloads",
         "date": "2026-12-09",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 19.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 20.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1158,7 +1158,7 @@
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 635.247 downloads",
+        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 578.397 downloads",
         "date": "2026-12-09",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
@@ -1176,7 +1176,7 @@
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 299.663 downloads",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 303.542 downloads",
         "date": "2026-12-09",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
@@ -1189,6 +1189,24 @@
         "credibility": "medium",
         "deleted": false,
         "signal_type": "Hugging Face"
+      },
+      {
+        "id": "https://github.com/mroops0111/openapi-mcp-gateway",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: openapi-mcp-gateway – OpenAPI to MCP with per-client OAuth scopes",
+        "date": "2026-12-09",
+        "source": "Hacker News",
+        "url": "https://github.com/mroops0111/openapi-mcp-gateway",
+        "summary": "Discussão recente com 2 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
       },
       {
         "id": "https://jaz-lang.ai/",
@@ -1252,7 +1270,7 @@
         "date": "2026-12-04",
         "source": "Hacker News",
         "url": "https://drawsolve.com/blog/building-with-ai",
-        "summary": "Discussão recente com 890 pontos e 500 comentários.",
+        "summary": "Discussão recente com 890 pontos e 501 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1261,48 +1279,12 @@
         "credibility": "medium",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://getresident.app",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
-        "date": "2026-12-02",
-        "source": "Hacker News",
-        "url": "https://getresident.app",
-        "summary": "Discussão recente com 3 pontos e 2 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://pine.pmnd.re/",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Pine – AI agents that react to events, not just chat",
-        "date": "2026-12-02",
-        "source": "Hacker News",
-        "url": "https://pine.pmnd.re/",
-        "summary": "Discussão recente com 2 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
-    "added": 23,
-    "at": "2026-12-09T03:27:27+00:00"
+    "added": 22,
+    "at": "2026-12-09T20:15:45+00:00"
   }
 }
