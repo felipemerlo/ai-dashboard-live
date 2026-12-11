@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:44:22+00:00",
+  "generated_at": "2026-12-11T09:00:26+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,14 +288,48 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.15491v1",
+        "id": "http://arxiv.org/abs/2612.17347v1",
+        "category": "research",
+        "subcategory": "Agentes e arquitetura",
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "date": "2026-12-10",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.17347v1",
+        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.17346v1",
+        "category": "research",
+        "subcategory": "Modelos de linguagem",
+        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+        "date": "2026-12-10",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.17346v1",
+        "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We a",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.17345v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-        "date": "2026-12-09",
+        "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+        "date": "2026-12-10",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15491v1",
-        "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propose to contrast a strong teacher with a negatively steered version of itself, using a natural-languag",
+        "url": "http://arxiv.org/abs/2612.17345v1",
+        "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -305,14 +339,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.15490v1",
+        "id": "http://arxiv.org/abs/2612.17344v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-        "date": "2026-12-09",
+        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+        "date": "2026-12-10",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15490v1",
-        "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency respons",
+        "url": "http://arxiv.org/abs/2612.17344v1",
+        "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -322,14 +356,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.15489v1",
+        "id": "http://arxiv.org/abs/2612.17342v1",
         "category": "research",
         "subcategory": "Agentes e arquitetura",
-        "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
-        "date": "2026-12-09",
+        "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+        "date": "2026-12-10",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15489v1",
-        "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and time, and enriches captions with personalized information. We train the agent using reinforcement lear",
+        "url": "http://arxiv.org/abs/2612.17342v1",
+        "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arb",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -339,48 +373,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.15488v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "On the science of autonomous research and discovery I",
-        "date": "2026-12-09",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15488v1",
-        "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simpl",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.15487v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-        "date": "2026-12-09",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15487v1",
-        "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In feedback, the agent struggles to locate errors: it does not know which objects and frames to inspec",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.15486v1",
+        "id": "http://arxiv.org/abs/2612.17343v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-        "date": "2026-12-09",
+        "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+        "date": "2026-12-10",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15486v1",
-        "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight adapter that refines the representation of a frozen, pretrained reconstruction model and thereby enabl",
+        "url": "http://arxiv.org/abs/2612.17343v1",
+        "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -390,14 +390,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.15485v1",
+        "id": "http://arxiv.org/abs/2612.17340v1",
         "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
-        "date": "2026-12-09",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+        "date": "2026-12-10",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15485v1",
-        "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors without recovering the static content they occlude, leaving holes in the reconstruction. We present DiFF",
+        "url": "http://arxiv.org/abs/2612.17340v1",
+        "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant R",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -407,14 +407,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.15482v1",
+        "id": "http://arxiv.org/abs/2612.17336v1",
         "category": "research",
         "subcategory": "Agentes e arquitetura",
-        "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-        "date": "2026-12-09",
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "date": "2026-12-10",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.15482v1",
-        "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal personal data. In this paper, we study the setting where agents need to answer questions grounded in lo",
+        "url": "http://arxiv.org/abs/2612.17336v1",
+        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks wi",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 218.857 estrelas",
+        "title": "firecrawl/firecrawl — 219.192 estrelas",
         "date": "2026-12-10",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,8 +1050,8 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 208.270 estrelas",
-        "date": "2026-12-10",
+        "title": "DietrichGebert/ponytail — 208.736 estrelas",
+        "date": "2026-12-11",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
         "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
@@ -1068,8 +1068,8 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.612 estrelas",
-        "date": "2026-12-10",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.624 estrelas",
+        "date": "2026-12-11",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
@@ -1086,8 +1086,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.087 estrelas",
-        "date": "2026-12-10",
+        "title": "hypit-ai/hypit — 33.171 estrelas",
+        "date": "2026-12-11",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1104,8 +1104,8 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 26.803 estrelas",
-        "date": "2026-12-10",
+        "title": "xerj-org/xerj — 26.911 estrelas",
+        "date": "2026-12-11",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
         "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
@@ -1122,8 +1122,8 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 25.057 estrelas",
-        "date": "2026-12-10",
+        "title": "lexmount/moli — 25.088 estrelas",
+        "date": "2026-12-11",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
         "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
@@ -1141,10 +1141,10 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 646.883 downloads",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 20.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 23.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1159,7 +1159,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 520.464 downloads",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
@@ -1177,7 +1177,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 307.569 downloads",
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 11.",
@@ -1191,6 +1191,42 @@
         "signal_type": "Hugging Face"
       },
       {
+        "id": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
+        "date": "2026-12-10",
+        "source": "Hacker News",
+        "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
+        "summary": "Discussão recente com 2 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://webrail.dev/",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+        "date": "2026-12-10",
+        "source": "Hacker News",
+        "url": "https://webrail.dev/",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
         "id": "https://getalesia.com/en",
         "category": "trends",
         "subcategory": "Discussões de builders",
@@ -1198,7 +1234,7 @@
         "date": "2026-12-10",
         "source": "Hacker News",
         "url": "https://getalesia.com/en",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "summary": "Discussão recente com 2 pontos e 1 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1261,48 +1297,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://commonplace-technologies.github.io/kernel/testbed/",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
-        "date": "2026-12-09",
-        "source": "Hacker News",
-        "url": "https://commonplace-technologies.github.io/kernel/testbed/",
-        "summary": "Discussão recente com 15 pontos e 4 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://jaz-lang.ai/",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "JAZ is a minimalist, open-source Python framework for cost-efficient LLM agents",
-        "date": "2026-12-08",
-        "source": "Hacker News",
-        "url": "https://jaz-lang.ai/",
-        "summary": "Discussão recente com 2 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-10T13:44:22+00:00"
+    "at": "2026-12-11T09:00:26+00:00"
   }
 }
