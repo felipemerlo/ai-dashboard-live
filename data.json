@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:28:44+00:00",
+  "generated_at": "2026-12-12T21:48:46+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 219.536 estrelas",
+        "title": "firecrawl/firecrawl — 219.744 estrelas",
         "date": "2026-12-12",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 209.600 estrelas",
+        "title": "DietrichGebert/ponytail — 210.483 estrelas",
         "date": "2026-12-12",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.638 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.649 estrelas",
         "date": "2026-12-12",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.151 estrelas",
+        "title": "hypit-ai/hypit — 33.139 estrelas",
         "date": "2026-12-12",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 26.913 estrelas",
+        "title": "xerj-org/xerj — 26.950 estrelas",
         "date": "2026-12-12",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
@@ -1122,7 +1122,7 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 25.119 estrelas",
+        "title": "lexmount/moli — 25.132 estrelas",
         "date": "2026-12-12",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
@@ -1140,11 +1140,11 @@
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 653.565 downloads",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 691.159 downloads",
         "date": "2026-12-12",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 26.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 28.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1158,7 +1158,7 @@
         "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 462.782 downloads",
+        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 404.138 downloads",
         "date": "2026-12-12",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
@@ -1176,7 +1176,7 @@
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 311.173 downloads",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 315.472 downloads",
         "date": "2026-12-12",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
@@ -1189,6 +1189,24 @@
         "credibility": "medium",
         "deleted": false,
         "signal_type": "Hugging Face"
+      },
+      {
+        "id": "https://github.com/abird-ai/zerogravity",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: Zerogravity: An inference stack your agents can program live in Rust",
+        "date": "2026-12-12",
+        "source": "Hacker News",
+        "url": "https://github.com/abird-ai/zerogravity",
+        "summary": "Discussão recente com 4 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
       },
       {
         "id": "https://github.com/nikhilshinday/plug",
@@ -1279,30 +1297,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/evergreen-it-dev/folio",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: FolioWiki – LLM wiki in Git with real-time editing and MCP for agents",
-        "date": "2026-12-10",
-        "source": "Hacker News",
-        "url": "https://github.com/evergreen-it-dev/folio",
-        "summary": "Discussão recente com 3 pontos e 1 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-12T05:28:44+00:00"
+    "at": "2026-12-12T21:48:46+00:00"
   }
 }
