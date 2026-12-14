@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:26:34+00:00",
+  "generated_at": "2026-12-14T07:30:23+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,31 +288,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.17347v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-        "date": "2026-12-10",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17347v1",
-        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.17346v1",
+        "id": "http://arxiv.org/abs/2612.19038v1",
         "category": "research",
         "subcategory": "Modelos de linguagem",
-        "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-        "date": "2026-12-10",
+        "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+        "date": "2026-12-11",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17346v1",
-        "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We a",
+        "url": "http://arxiv.org/abs/2612.19038v1",
+        "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language unde",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -322,14 +305,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.17345v1",
+        "id": "http://arxiv.org/abs/2612.19037v1",
         "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
-        "date": "2026-12-10",
+        "subcategory": "Modelos de linguagem",
+        "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+        "date": "2026-12-11",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17345v1",
-        "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light. We present VITRO, a Gaussian ray tracing method that refracts each ray through a closed container",
+        "url": "http://arxiv.org/abs/2612.19037v1",
+        "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing PCB schematic artifacts from images requires several capabilities together. The model must first rec",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -339,31 +322,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.17344v1",
-        "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-        "date": "2026-12-10",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17344v1",
-        "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simple observation: conditioning a video model on sparse keyframes improves the physical plausibility of",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.17342v1",
+        "id": "http://arxiv.org/abs/2612.19034v1",
         "category": "research",
         "subcategory": "Agentes e arquitetura",
-        "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-        "date": "2026-12-10",
+        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+        "date": "2026-12-11",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17342v1",
-        "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on synthetic datasets or narrow sensor domains, causing severe generalization errors when applied to arb",
+        "url": "http://arxiv.org/abs/2612.19034v1",
+        "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy.",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -373,48 +339,82 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.17343v1",
-        "category": "research",
-        "subcategory": "Multimodal e VLM",
-        "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
-        "date": "2026-12-10",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17343v1",
-        "summary": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and train a single model, SoundingBoxes, that jointly captions, timestamps, transcribes, and localizes",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.17340v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-        "date": "2026-12-10",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17340v1",
-        "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant R",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.17336v1",
+        "id": "http://arxiv.org/abs/2612.19031v1",
         "category": "research",
         "subcategory": "Agentes e arquitetura",
-        "title": "Agentic Video Motion Editing with Point Tracks",
-        "date": "2026-12-10",
+        "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+        "date": "2026-12-11",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.17336v1",
-        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks wi",
+        "url": "http://arxiv.org/abs/2612.19031v1",
+        "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement impro",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.19030v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "EigenMark : Robust and Undetectable Image Watermarking",
+        "date": "2026-12-11",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.19030v1",
+        "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contribution is to identify a stable subspace for watermark embedding that exhibits small recovery error",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.19029v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+        "date": "2026-12-11",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.19029v1",
+        "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.19027v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+        "date": "2026-12-11",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.19027v1",
+        "summary": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end, we build a dataset of \\textit{true friends}: word pairs with similar form and shared meaning across",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.19026v1",
+        "category": "research",
+        "subcategory": "Agentes e arquitetura",
+        "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+        "date": "2026-12-11",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.19026v1",
+        "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entit",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,8 +1032,8 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 219.915 estrelas",
-        "date": "2026-12-13",
+        "title": "firecrawl/firecrawl — 220.154 estrelas",
+        "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
         "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -1050,8 +1050,8 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 211.230 estrelas",
-        "date": "2026-12-13",
+        "title": "DietrichGebert/ponytail — 212.499 estrelas",
+        "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
         "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
@@ -1068,8 +1068,8 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.658 estrelas",
-        "date": "2026-12-13",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.676 estrelas",
+        "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
@@ -1086,8 +1086,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.192 estrelas",
-        "date": "2026-12-13",
+        "title": "hypit-ai/hypit — 33.249 estrelas",
+        "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1104,8 +1104,8 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 27.052 estrelas",
-        "date": "2026-12-13",
+        "title": "xerj-org/xerj — 27.209 estrelas",
+        "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
         "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
@@ -1122,8 +1122,8 @@
         "id": "https://github.com/lexmount/moli",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "lexmount/moli — 25.139 estrelas",
-        "date": "2026-12-13",
+        "title": "lexmount/moli — 25.166 estrelas",
+        "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/lexmount/moli",
         "summary": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
@@ -1141,7 +1141,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 702.995 downloads",
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 29.",
@@ -1159,7 +1159,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 345.773 downloads",
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "source": "Hugging Face",
         "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
@@ -1177,7 +1177,7 @@
         "category": "trends",
         "subcategory": "Modelos e comunidade",
         "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 319.937 downloads",
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 11.",
@@ -1303,6 +1303,6 @@
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-13T12:26:34+00:00"
+    "at": "2026-12-14T07:30:23+00:00"
   }
 }
