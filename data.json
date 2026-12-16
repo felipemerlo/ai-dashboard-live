@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:46:25+00:00",
+  "generated_at": "2026-12-16T05:43:35+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,14 +288,31 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.22962v1",
+        "id": "http://arxiv.org/abs/2612.25148v1",
+        "category": "research",
+        "subcategory": "Agentes e arquitetura",
+        "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+        "date": "2026-12-15",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.25148v1",
+        "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We present a training-free agentic framework that equips a multimodal large language model with tools to look, track, and reconsider. The agent combines visual inspection, point-based mask editing, track p",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25145v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
-        "date": "2026-12-14",
+        "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+        "date": "2026-12-15",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22962v1",
-        "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem,",
+        "url": "http://arxiv.org/abs/2612.25145v1",
+        "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no signal to infer occluded geometry. We introduce MapSplat, an approach for extending feed-forward geometry engines to predict partially-occluded surfaces, or \"2.6D\" reconstructions. Our key insight is tha",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -305,14 +322,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.22960v1",
+        "id": "http://arxiv.org/abs/2612.25144v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
-        "date": "2026-12-14",
+        "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+        "date": "2026-12-15",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22960v1",
-        "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction",
+        "url": "http://arxiv.org/abs/2612.25144v1",
+        "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phone captures into simulator assets rich in interaction physics that are useful for real2sim2real manipulation. PokeBot provides the missing interaction measurements: a person pushing objects with a US$2",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -322,82 +339,14 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.22959v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-        "date": "2026-12-14",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22959v1",
-        "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atom",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.22953v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
-        "date": "2026-12-14",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22953v1",
-        "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can l",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.22952v1",
-        "category": "research",
-        "subcategory": "Modelos de linguagem",
-        "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-        "date": "2026-12-14",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22952v1",
-        "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly eve",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.22951v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-        "date": "2026-12-14",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22951v1",
-        "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that a",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.22942v1",
+        "id": "http://arxiv.org/abs/2612.25141v1",
         "category": "research",
         "subcategory": "Multimodal e VLM",
-        "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-        "date": "2026-12-14",
+        "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+        "date": "2026-12-15",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22942v1",
-        "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouri",
+        "url": "http://arxiv.org/abs/2612.25141v1",
+        "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment f",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -407,14 +356,65 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.22939v1",
+        "id": "http://arxiv.org/abs/2612.25140v1",
         "category": "research",
-        "subcategory": "Modelos de linguagem",
-        "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-        "date": "2026-12-14",
+        "subcategory": "Multimodal e VLM",
+        "title": "Tour the World Using Internet Photos",
+        "date": "2026-12-15",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.22939v1",
-        "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing d",
+        "url": "http://arxiv.org/abs/2612.25140v1",
+        "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25139v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+        "date": "2026-12-15",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.25139v1",
+        "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT (Budget-adaptive nested DiT), which makes a pretrained DiT elastic while keeping its weights frozen. BanDiT ranks the components of the network by their effect on the generated sample, the",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25137v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "SELFPro: Single Image to Editable Element-Level Facade Programs",
+        "date": "2026-12-15",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.25137v1",
+        "summary": "We present SELFPro, an inverse procedural modeling method that recovers an editable facade program from a single image, capturing both the global layout and the detailed structure of individual elements. Unlike prior approaches limited to predefined assets or restricted parametric forms, SELFPro introduces a hierarchical representation combining facade-level layouts with element-level domain-specific languages (DSLs) for expressive modeling of complex window, balcony, and oriel forms. To recover",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.25136v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+        "date": "2026-12-15",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.25136v1",
+        "summary": "Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting. Different animals require different landmarks, connections, and skeletal representations. We introduce open-schema skeleton construction, a task in which the anatomical skeleton itself must be inferred from a single image, including which landmarks are applicable, how they connect, where they lie, and whether their locations can be reliably established.",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,8 +1032,8 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 220.534 estrelas",
-        "date": "2026-12-15",
+        "title": "firecrawl/firecrawl — 220.818 estrelas",
+        "date": "2026-12-16",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
         "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 213.448 estrelas",
+        "title": "DietrichGebert/ponytail — 214.091 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.703 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.724 estrelas",
         "date": "2026-12-15",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1086,8 +1086,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 32.910 estrelas",
-        "date": "2026-12-15",
+        "title": "hypit-ai/hypit — 32.988 estrelas",
+        "date": "2026-12-16",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1101,28 +1101,10 @@
         "signal_type": "GitHub"
       },
       {
-        "id": "https://github.com/xerj-org/xerj",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 27.252 estrelas",
-        "date": "2026-12-15",
-        "source": "GitHub",
-        "url": "https://github.com/xerj-org/xerj",
-        "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 27.166 estrelas",
+        "title": "wrong-nebula/sculta — 28.706 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1137,11 +1119,29 @@
         "signal_type": "GitHub"
       },
       {
+        "id": "https://github.com/xerj-org/xerj",
+        "category": "trends",
+        "subcategory": "Agentes locais e self-hosted",
+        "title": "xerj-org/xerj — 27.391 estrelas",
+        "date": "2026-12-16",
+        "source": "GitHub",
+        "url": "https://github.com/xerj-org/xerj",
+        "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
+        "tags": [
+          "GitHub",
+          "open-source"
+        ],
+        "credibility": "medium",
+        "deleted": false,
+        "signal_type": "GitHub"
+      },
+      {
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 709.287 downloads",
-        "date": "2026-12-15",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 709.898 downloads",
+        "date": "2026-12-16",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 30.",
@@ -1158,8 +1158,8 @@
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 325.230 downloads",
-        "date": "2026-12-15",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 327.546 downloads",
+        "date": "2026-12-16",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 11.",
@@ -1173,14 +1173,14 @@
         "signal_type": "Hugging Face"
       },
       {
-        "id": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
+        "id": "https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA — 287.364 downloads",
-        "date": "2026-12-15",
+        "title": "McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised — 278.266 downloads",
+        "date": "2026-12-16",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/farbodtavakkoli/OTel-2.0-LLM-31B-IT-QLoRA",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 3.",
+        "url": "https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 56.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1189,6 +1189,42 @@
         "credibility": "medium",
         "deleted": false,
         "signal_type": "Hugging Face"
+      },
+      {
+        "id": "https://news.ycombinator.com/item?id=50913951",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Ask HN: How do you organize your monorepo?",
+        "date": "2026-12-16",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50913951",
+        "summary": "Discussão recente com 5 pontos e 3 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://github.com/jdefrancesco/SrcWranglr",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: SrcWranglr v1.8 – Reliable/Fast Vuln Discovery",
+        "date": "2026-12-15",
+        "source": "Hacker News",
+        "url": "https://github.com/jdefrancesco/SrcWranglr",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
       },
       {
         "id": "https://github.com/runtypelabs/rsim",
@@ -1234,7 +1270,7 @@
         "date": "2026-12-14",
         "source": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=50891739",
-        "summary": "Discussão recente com 71 pontos e 41 comentários.",
+        "summary": "Discussão recente com 82 pontos e 45 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1261,48 +1297,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/nikhilshinday/plug",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
-        "date": "2026-12-11",
-        "source": "Hacker News",
-        "url": "https://github.com/nikhilshinday/plug",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/asbjornenge/varde",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Varde – an open protocol for AI agents to find each other and negotiate",
-        "date": "2026-12-10",
-        "source": "Hacker News",
-        "url": "https://github.com/asbjornenge/varde",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-15T09:46:25+00:00"
+    "at": "2026-12-16T05:43:35+00:00"
   }
 }
