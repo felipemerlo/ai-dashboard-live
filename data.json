@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:53:08+00:00",
+  "generated_at": "2026-12-16T23:52:19+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 221.007 estrelas",
+        "title": "firecrawl/firecrawl — 221.106 estrelas",
         "date": "2026-12-16",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 214.499 estrelas",
+        "title": "DietrichGebert/ponytail — 214.693 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.743 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.746 estrelas",
         "date": "2026-12-16",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.043 estrelas",
+        "title": "hypit-ai/hypit — 33.058 estrelas",
         "date": "2026-12-16",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 29.639 estrelas",
+        "title": "wrong-nebula/sculta — 29.917 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1122,7 +1122,7 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 27.462 estrelas",
+        "title": "xerj-org/xerj — 27.485 estrelas",
         "date": "2026-12-16",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
@@ -1303,6 +1303,6 @@
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-16T16:53:08+00:00"
+    "at": "2026-12-16T23:52:19+00:00"
   }
 }
