@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:14:53+00:00",
+  "generated_at": "2026-12-18T21:43:28+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,8 +1032,8 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 221.586 estrelas",
-        "date": "2026-12-17",
+        "title": "firecrawl/firecrawl — 221.696 estrelas",
+        "date": "2026-12-18",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
         "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 215.767 estrelas",
+        "title": "DietrichGebert/ponytail — 215.984 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.801 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.808 estrelas",
         "date": "2026-12-18",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1086,8 +1086,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.220 estrelas",
-        "date": "2026-12-17",
+        "title": "hypit-ai/hypit — 33.242 estrelas",
+        "date": "2026-12-18",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 31.879 estrelas",
+        "title": "wrong-nebula/sculta — 32.226 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1122,7 +1122,7 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 27.689 estrelas",
+        "title": "xerj-org/xerj — 27.773 estrelas",
         "date": "2026-12-18",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
@@ -1144,7 +1144,7 @@
         "date": "2026-12-18",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 31.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 30.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1180,7 +1180,7 @@
         "date": "2026-12-18",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 233.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 232.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1191,14 +1191,32 @@
         "signal_type": "Hugging Face"
       },
       {
-        "id": "https://coderats.llc/",
+        "id": "https://metarank.co/",
         "category": "trends",
         "subcategory": "Discussões de builders",
-        "title": "Show HN: Sudoer – a Vim-first IDE built around agent CLIs and actor-driven flows",
-        "date": "2026-12-17",
+        "title": "Show HN: Metarank – metacritic for electronic goods, with search driven by Jev",
+        "date": "2026-12-18",
         "source": "Hacker News",
-        "url": "https://coderats.llc/",
-        "summary": "Discussão recente com 3 pontos e 2 comentários.",
+        "url": "https://metarank.co/",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://news.ycombinator.com/item?id=50957580",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "As a swe what do you do in a year?",
+        "date": "2026-12-18",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50957580",
+        "summary": "Discussão recente com 1 pontos e 2 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1234,7 +1252,7 @@
         "date": "2026-12-17",
         "source": "Hacker News",
         "url": "https://github.com/openspans/openspans",
-        "summary": "Discussão recente com 5 pontos e 2 comentários.",
+        "summary": "Discussão recente com 6 pontos e 2 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1279,30 +1297,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/runtypelabs/rsim",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
-        "date": "2026-12-14",
-        "source": "Hacker News",
-        "url": "https://github.com/runtypelabs/rsim",
-        "summary": "Discussão recente com 6 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-18T12:14:53+00:00"
+    "at": "2026-12-18T21:43:28+00:00"
   }
 }
