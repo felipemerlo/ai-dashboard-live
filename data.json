@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:37:22+00:00",
+  "generated_at": "2026-12-18T12:14:53+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -288,14 +288,31 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.29065v1",
+        "id": "http://arxiv.org/abs/2612.29449v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "AMoMo: The Future as a Query for World Motion Models",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29449v1",
+        "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to p",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29450v1",
         "category": "research",
         "subcategory": "Pesquisa aplicada",
-        "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
         "date": "2026-12-17",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29065v1",
-        "summary": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed cost, regardless of the context length. The mechanism is fragile. The memory is a network continuously rewritten by the data it must retain, and several works report instabilities. Yet no stability con",
+        "url": "http://arxiv.org/abs/2612.29450v1",
+        "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPre",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -305,116 +322,99 @@
         "deleted": false
       },
       {
-        "id": "http://arxiv.org/abs/2612.29063v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
-        "date": "2026-12-17",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29063v1",
-        "summary": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis and struggle to verify whether modelling, solving and verification artifacts jointly support a conclusion. We present CryptoBench-SC, a verifiable execution-based benchmark for evaluating agent",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.29057v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
-        "date": "2026-12-17",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29057v1",
-        "summary": "Diffusion models have emerged as powerful tools for generating diverse urban driving videos. However, existing approaches typically rely on predefined map layouts to guide generation, limiting their ability to synthesize novel scenes. We present JUMEAU, a unified framework for the joint generation of map layouts and perspective driving videos. We first introduce a novel map representation that encodes road geometry, scene layout, and dynamic agent attributes. Represented in bird's-eye view, the",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.29054v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
-        "date": "2026-12-17",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29054v1",
-        "summary": "We propose SceneRoll, a Diffusion Forcing model for unbounded indoor 3D Gaussian scene generation. Existing methods for large-scale 3D scene generation generate scenes by conditioning each new window on previously generated content that remains fixed. Errors in earlier windows therefore cannot be corrected and propagate to later ones. To generate scenes of arbitrary size, we apply Diffusion Forcing to a dense latent canvas of 3D scenes, assigning an individual noise level to every token. This al",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.29050v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians",
-        "date": "2026-12-17",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29050v1",
-        "summary": "Machine-learned Kohn-Sham Hamiltonians can bypass costly self-consistent density functional theory (DFT) calculations, but their practical use requires identifying predictions with large errors that should be recomputed with DFT. In this work, we introduce HIVE (Hamiltonian Iterative Velocity Estimator), an equivariant Hamiltonian prediction model that also provides an error ranking that needs no field evaluations beyond the prediction rollout. During training, the model sees one randomly sample",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.29045v1",
-        "category": "research",
-        "subcategory": "Pesquisa aplicada",
-        "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
-        "date": "2026-12-17",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29045v1",
-        "summary": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the field does not yet have diagnostics with known error rates for monitoring closed-loop experiments for batch effects, despite several common techniques for pre-processing plate data. We explore how batch",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.29043v1",
-        "category": "research",
-        "subcategory": "Agentes e arquitetura",
-        "title": "Modelling Templates: an open, object-oriented modelling language for engineers and agents",
-        "date": "2026-12-17",
-        "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29043v1",
-        "summary": "Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapter to a model it cannot fully read. Agent harnesses, in which language models carry out engineering tasks through tools, are likely to become the next integration layer, and on closed models they only",
-        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
-        "tags": [
-          "paper",
-          "AI"
-        ],
-        "credibility": "high",
-        "deleted": false
-      },
-      {
-        "id": "http://arxiv.org/abs/2612.29041v1",
+        "id": "http://arxiv.org/abs/2612.29448v1",
         "category": "research",
         "subcategory": "Modelos de linguagem",
-        "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
         "date": "2026-12-17",
         "source": "arXiv",
-        "url": "http://arxiv.org/abs/2612.29041v1",
-        "summary": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezing completed rows instead of continuing to update them changed the text of 16 out of 256 answers. Fixing the number of rows in each expert matrix multiplication eliminated the observed differences. Sensitivity to neighboring prompts also appeared in autoregress",
+        "url": "http://arxiv.org/abs/2612.29448v1",
+        "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the determ",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29447v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29447v1",
+        "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29444v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29444v1",
+        "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outp",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29445v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29445v1",
+        "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this,",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29446v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29446v1",
+        "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29443v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29443v1",
+        "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidi",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 221.475 estrelas",
+        "title": "firecrawl/firecrawl — 221.586 estrelas",
         "date": "2026-12-17",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 215.534 estrelas",
+        "title": "DietrichGebert/ponytail — 215.767 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,8 +1068,8 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.784 estrelas",
-        "date": "2026-12-17",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.801 estrelas",
+        "date": "2026-12-18",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.178 estrelas",
+        "title": "hypit-ai/hypit — 33.220 estrelas",
         "date": "2026-12-17",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 31.491 estrelas",
+        "title": "wrong-nebula/sculta — 31.879 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1122,7 +1122,7 @@
         "id": "https://github.com/xerj-org/xerj",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "xerj-org/xerj — 27.637 estrelas",
+        "title": "xerj-org/xerj — 27.689 estrelas",
         "date": "2026-12-18",
         "source": "GitHub",
         "url": "https://github.com/xerj-org/xerj",
@@ -1140,11 +1140,11 @@
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 721.249 downloads",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 726.919 downloads",
         "date": "2026-12-18",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 30.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 31.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1158,7 +1158,7 @@
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 332.905 downloads",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 334.754 downloads",
         "date": "2026-12-18",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
@@ -1173,14 +1173,14 @@
         "signal_type": "Hugging Face"
       },
       {
-        "id": "https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised",
+        "id": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised — 278.925 downloads",
+        "title": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF — 286.707 downloads",
         "date": "2026-12-18",
         "source": "Hugging Face",
-        "url": "https://huggingface.co/McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp-supervised",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 56.",
+        "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 233.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1198,7 +1198,7 @@
         "date": "2026-12-17",
         "source": "Hacker News",
         "url": "https://coderats.llc/",
-        "summary": "Discussão recente com 3 pontos e 1 comentários.",
+        "summary": "Discussão recente com 3 pontos e 2 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1303,6 +1303,6 @@
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-18T04:37:22+00:00"
+    "at": "2026-12-18T12:14:53+00:00"
   }
 }
