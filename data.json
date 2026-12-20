@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:01:29+00:00",
+  "generated_at": "2026-12-20T21:17:08+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 222.260 estrelas",
+        "title": "firecrawl/firecrawl — 222.324 estrelas",
         "date": "2026-12-20",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 217.053 estrelas",
+        "title": "DietrichGebert/ponytail — 217.143 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,11 +1068,29 @@
         "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 100.243 estrelas",
+        "title": "Ebony-Vinyl/dsh-our-free-model — 100.253 estrelas",
         "date": "2026-12-20",
         "source": "GitHub",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
+        "tags": [
+          "GitHub",
+          "open-source"
+        ],
+        "credibility": "medium",
+        "deleted": false,
+        "signal_type": "GitHub"
+      },
+      {
+        "id": "https://github.com/wrong-nebula/sculta",
+        "category": "trends",
+        "subcategory": "Agentes locais e self-hosted",
+        "title": "wrong-nebula/sculta — 33.943 estrelas",
+        "date": "2026-12-14",
+        "source": "GitHub",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
         "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
         "tags": [
           "GitHub",
@@ -1101,28 +1119,10 @@
         "signal_type": "GitHub"
       },
       {
-        "id": "https://github.com/wrong-nebula/sculta",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 33.828 estrelas",
-        "date": "2026-12-14",
-        "source": "GitHub",
-        "url": "https://github.com/wrong-nebula/sculta",
-        "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.234 estrelas",
+        "title": "hypit-ai/hypit — 33.242 estrelas",
         "date": "2026-12-20",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1180,7 +1180,7 @@
         "date": "2026-12-20",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 233.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 234.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1303,6 +1303,6 @@
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-20T17:01:29+00:00"
+    "at": "2026-12-20T21:17:08+00:00"
   }
 }
