@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:14:34+00:00",
+  "generated_at": "2026-12-20T11:49:32+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -279,6 +279,142 @@
         "source": "arXiv",
         "url": "http://arxiv.org/abs/2605.21482v1",
         "summary": "Deep research, in which an agent searches the open web, collects evidence, and derives an answer through extended reasoning, is a prominent use case for frontier language models. Frontier deep research products score high on existing benchmarks, making it difficult to distinguish their capabilities from current evaluation data alone. We introduce DeepWeb-Bench, a deep research benchmark that is substantially harder than existing benchmarks for the current frontier. Difficulty comes from three pr",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29449v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "AMoMo: The Future as a Query for World Motion Models",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29449v1",
+        "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed frame, without generating any future image. A decoder combines this readout with the observed depth to p",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29450v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29450v1",
+        "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPre",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29448v1",
+        "category": "research",
+        "subcategory": "Modelos de linguagem",
+        "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29448v1",
+        "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the determ",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29447v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29447v1",
+        "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29444v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29444v1",
+        "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outp",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29445v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29445v1",
+        "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stick and honey dripping from a spoon\" may instead show smoke emerging from the spoon. To address this,",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29446v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29446v1",
+        "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding signal be trusted? We identify two failure modes: Proposer bias, where question rewards favor invalid",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.29443v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+        "date": "2026-12-17",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.29443v1",
+        "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from internet photo collections, with a sampling strategy that constructs source--target view sets using bidi",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -896,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 222.042 estrelas",
+        "title": "firecrawl/firecrawl — 222.141 estrelas",
         "date": "2026-12-20",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -914,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 216.734 estrelas",
+        "title": "DietrichGebert/ponytail — 216.918 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -932,8 +1068,8 @@
         "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 100.010 estrelas",
-        "date": "2026-12-19",
+        "title": "Ebony-Vinyl/dsh-our-free-model — 100.163 estrelas",
+        "date": "2026-12-20",
         "source": "GitHub",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
@@ -950,7 +1086,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.833 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.839 estrelas",
         "date": "2026-12-20",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -968,7 +1104,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 33.278 estrelas",
+        "title": "wrong-nebula/sculta — 33.545 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -986,7 +1122,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.180 estrelas",
+        "title": "hypit-ai/hypit — 33.217 estrelas",
         "date": "2026-12-20",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1004,7 +1140,7 @@
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 731.162 downloads",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 885.952 downloads",
         "date": "2026-12-20",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
@@ -1022,7 +1158,7 @@
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 337.755 downloads",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 338.273 downloads",
         "date": "2026-12-20",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
@@ -1040,7 +1176,7 @@
         "id": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF — 297.174 downloads",
+        "title": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF — 314.378 downloads",
         "date": "2026-12-20",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
@@ -1134,7 +1270,7 @@
         "date": "2026-12-17",
         "source": "Hacker News",
         "url": "https://peak.unfoldml.com/",
-        "summary": "Discussão recente com 2 pontos e 0 comentários.",
+        "summary": "Discussão recente com 3 pontos e 0 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1166,7 +1302,7 @@
   },
   "deleted_urls": [],
   "last_update": {
-    "added": 15,
-    "at": "2026-12-20T04:14:34+00:00"
+    "added": 23,
+    "at": "2026-12-20T11:49:32+00:00"
   }
 }
