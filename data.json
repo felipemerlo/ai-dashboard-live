@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:43:00+00:00",
+  "generated_at": "2026-12-22T22:51:22+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 222.926 estrelas",
+        "title": "firecrawl/firecrawl — 223.103 estrelas",
         "date": "2026-12-22",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 218.106 estrelas",
+        "title": "DietrichGebert/ponytail — 218.310 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 100.831 estrelas",
+        "title": "Ebony-Vinyl/dsh-our-free-model — 100.915 estrelas",
         "date": "2026-12-22",
         "source": "GitHub",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 35.776 estrelas",
+        "title": "wrong-nebula/sculta — 36.051 estrelas",
         "date": "2026-12-22",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.889 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.890 estrelas",
         "date": "2026-12-22",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1122,8 +1122,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.392 estrelas",
-        "date": "2026-12-21",
+        "title": "hypit-ai/hypit — 33.414 estrelas",
+        "date": "2026-12-22",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1191,6 +1191,24 @@
         "signal_type": "Hugging Face"
       },
       {
+        "id": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+        "date": "2026-12-22",
+        "source": "Hacker News",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
         "id": "https://arxiv.org/abs/2412.06512",
         "category": "trends",
         "subcategory": "Discussões de builders",
@@ -1217,42 +1235,6 @@
         "source": "Hacker News",
         "url": "https://poros-mcp.vercel.app/",
         "summary": "Discussão recente com 2 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://olivares.ai/",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Olivares AI, a Linux server for all the AI and local models",
-        "date": "2026-12-21",
-        "source": "Hacker News",
-        "url": "https://olivares.ai/",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://news.ycombinator.com/item?id=50991552",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Olivares AI, a Linux server for all your AI",
-        "date": "2026-12-21",
-        "source": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50991552",
-        "summary": "Discussão recente com 6 pontos e 0 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1297,12 +1279,30 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://news.ycombinator.com/item?id=50957580",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "As a swe what do you do in a year?",
+        "date": "2026-12-18",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50957580",
+        "summary": "Discussão recente com 1 pontos e 4 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 23,
-    "at": "2026-12-22T13:43:00+00:00"
+    "at": "2026-12-22T22:51:22+00:00"
   }
 }
