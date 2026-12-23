@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:21:57+00:00",
+  "generated_at": "2026-12-23T22:42:07+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 223.302 estrelas",
+        "title": "firecrawl/firecrawl — 223.458 estrelas",
         "date": "2026-12-23",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 218.612 estrelas",
+        "title": "DietrichGebert/ponytail — 218.826 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 101.176 estrelas",
+        "title": "Ebony-Vinyl/dsh-our-free-model — 101.260 estrelas",
         "date": "2026-12-23",
         "source": "GitHub",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 36.557 estrelas",
+        "title": "wrong-nebula/sculta — 36.814 estrelas",
         "date": "2026-12-23",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.902 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.906 estrelas",
         "date": "2026-12-23",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1122,8 +1122,8 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.470 estrelas",
-        "date": "2026-12-22",
+        "title": "hypit-ai/hypit — 33.469 estrelas",
+        "date": "2026-12-23",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
         "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
@@ -1144,7 +1144,7 @@
         "date": "2026-12-23",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 30.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 31.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1162,7 +1162,7 @@
         "date": "2026-12-23",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 235.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 237.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1198,7 +1198,7 @@
         "date": "2026-12-23",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 431.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 433.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1207,6 +1207,24 @@
         "credibility": "medium",
         "deleted": false,
         "signal_type": "Hugging Face"
+      },
+      {
+        "id": "https://news.ycombinator.com/item?id=51027464",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Ask HN: Any purely vibe-coded product reached 1M MAU?",
+        "date": "2026-12-23",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51027464",
+        "summary": "Discussão recente com 2 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
       },
       {
         "id": "https://github.com/thom-heinrich/piratecontextprotocol",
@@ -1297,30 +1315,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://news.ycombinator.com/item?id=50957580",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "As a swe what do you do in a year?",
-        "date": "2026-12-18",
-        "source": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50957580",
-        "summary": "Discussão recente com 1 pontos e 4 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 24,
-    "at": "2026-12-23T13:21:57+00:00"
+    "at": "2026-12-23T22:42:07+00:00"
   }
 }
