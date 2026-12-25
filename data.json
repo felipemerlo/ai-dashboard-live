@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:11:16+00:00",
+  "generated_at": "2026-12-25T13:20:17+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1029,118 +1029,10 @@
         "signal_type": "Hacker News"
       },
       {
-        "id": "https://github.com/firecrawl/firecrawl",
-        "category": "trends",
-        "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 223.794 estrelas",
-        "date": "2026-12-25",
-        "source": "GitHub",
-        "url": "https://github.com/firecrawl/firecrawl",
-        "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/DietrichGebert/ponytail",
-        "category": "trends",
-        "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 219.393 estrelas",
-        "date": "2026-12-14",
-        "source": "GitHub",
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 101.635 estrelas",
-        "date": "2026-12-24",
-        "source": "GitHub",
-        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-        "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/wrong-nebula/sculta",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 37.704 estrelas",
-        "date": "2026-12-24",
-        "source": "GitHub",
-        "url": "https://github.com/wrong-nebula/sculta",
-        "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.923 estrelas",
-        "date": "2026-12-24",
-        "source": "GitHub",
-        "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
-        "summary": "An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
-        "id": "https://github.com/hypit-ai/hypit",
-        "category": "trends",
-        "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.478 estrelas",
-        "date": "2026-12-24",
-        "source": "GitHub",
-        "url": "https://github.com/hypit-ai/hypit",
-        "summary": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
-        "why_it_matters": "Sinal de adoção técnica: estrelas, atividade e repos recentes indicam onde desenvolvedores estão concentrando atenção.",
-        "tags": [
-          "GitHub",
-          "open-source"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "GitHub"
-      },
-      {
         "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 380.301 downloads",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 380.628 downloads",
         "date": "2026-12-25",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
@@ -1158,11 +1050,11 @@
         "id": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF — 358.582 downloads",
+        "title": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF — 365.191 downloads",
         "date": "2026-12-25",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 237.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 238.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1176,7 +1068,7 @@
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 344.400 downloads",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 347.002 downloads",
         "date": "2026-12-25",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
@@ -1194,11 +1086,11 @@
         "id": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF — 295.485 downloads",
+        "title": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF — 302.170 downloads",
         "date": "2026-12-25",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 435.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 437.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1207,6 +1099,24 @@
         "credibility": "medium",
         "deleted": false,
         "signal_type": "Hugging Face"
+      },
+      {
+        "id": "https://github.com/rgcglobalnetservices/agentvitrina",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Show HN: AgentVitrina – make a WooCommerce store readable by AI (llms.txt)",
+        "date": "2026-12-25",
+        "source": "Hacker News",
+        "url": "https://github.com/rgcglobalnetservices/agentvitrina",
+        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
       },
       {
         "id": "https://stylus.dev/",
@@ -1297,30 +1207,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://poros-mcp.vercel.app/",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
-        "date": "2026-12-21",
-        "source": "Hacker News",
-        "url": "https://poros-mcp.vercel.app/",
-        "summary": "Discussão recente com 3 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
-    "added": 24,
-    "at": "2026-12-25T05:11:16+00:00"
+    "added": 18,
+    "at": "2026-12-25T13:20:17+00:00"
   }
 }
