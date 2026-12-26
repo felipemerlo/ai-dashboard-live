@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:40:37+00:00",
+  "generated_at": "2026-12-26T21:32:47+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 224.164 estrelas",
+        "title": "firecrawl/firecrawl — 224.290 estrelas",
         "date": "2026-12-26",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 219.904 estrelas",
+        "title": "DietrichGebert/ponytail — 220.069 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 102.037 estrelas",
+        "title": "Ebony-Vinyl/dsh-our-free-model — 102.146 estrelas",
         "date": "2026-12-26",
         "source": "GitHub",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 39.022 estrelas",
+        "title": "wrong-nebula/sculta — 39.459 estrelas",
         "date": "2026-12-25",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 33.957 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 33.960 estrelas",
         "date": "2026-12-26",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1122,7 +1122,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.568 estrelas",
+        "title": "hypit-ai/hypit — 33.586 estrelas",
         "date": "2026-12-24",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1321,6 +1321,6 @@
   "deleted_urls": [],
   "last_update": {
     "added": 24,
-    "at": "2026-12-26T12:40:37+00:00"
+    "at": "2026-12-26T21:32:47+00:00"
   }
 }
