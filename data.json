@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:35:26+00:00",
+  "generated_at": "2026-12-30T13:52:49+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -279,6 +279,142 @@
         "source": "arXiv",
         "url": "http://arxiv.org/abs/2605.21482v1",
         "summary": "Deep research, in which an agent searches the open web, collects evidence, and derives an answer through extended reasoning, is a prominent use case for frontier language models. Frontier deep research products score high on existing benchmarks, making it difficult to distinguish their capabilities from current evaluation data alone. We introduce DeepWeb-Bench, a deep research benchmark that is substantially harder than existing benchmarks for the current frontier. Difficulty comes from three pr",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47191v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47191v1",
+        "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where th",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47188v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "Imagine a World with an Evolving Panoramic Memory",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47188v1",
+        "summary": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconstructs an initial scene, whose renderings guide a diffusion model to jointly generate the panoramas.",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47187v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47187v1",
+        "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive bias",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47186v1",
+        "category": "research",
+        "subcategory": "Multimodal e VLM",
+        "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47186v1",
+        "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped wit",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47176v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Toner: Improving Muon and AdamW with Input Geometry",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47176v1",
+        "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates where layer inputs are better conditioned and map them back to the original weights. Applied to Muon (M",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47173v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47173v1",
+        "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under Gaussian label noise, then fixed positive mixtures and fixed affine combinations of two fields, guid",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47170v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47170v1",
+        "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight",
+        "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
+        "tags": [
+          "paper",
+          "AI"
+        ],
+        "credibility": "high",
+        "deleted": false
+      },
+      {
+        "id": "http://arxiv.org/abs/2612.47169v1",
+        "category": "research",
+        "subcategory": "Pesquisa aplicada",
+        "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+        "date": "2026-12-29",
+        "source": "arXiv",
+        "url": "http://arxiv.org/abs/2612.47169v1",
+        "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 12 datasets, four domains, and 42 dataset-task settings. Using this benchmark, we evaluate seven SSL",
         "why_it_matters": "Paper recente em fonte primária; vale acompanhar contribuição, método e limitações antes de transformar em decisão de produto.",
         "tags": [
           "paper",
@@ -896,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 225.611 estrelas",
+        "title": "firecrawl/firecrawl — 225.896 estrelas",
         "date": "2026-12-30",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -914,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 222.060 estrelas",
+        "title": "DietrichGebert/ponytail — 222.350 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -932,7 +1068,7 @@
         "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 103.125 estrelas",
+        "title": "Ebony-Vinyl/dsh-our-free-model — 103.330 estrelas",
         "date": "2026-12-30",
         "source": "GitHub",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
@@ -950,7 +1086,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 42.036 estrelas",
+        "title": "wrong-nebula/sculta — 42.296 estrelas",
         "date": "2026-12-29",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -968,7 +1104,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 34.017 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 34.023 estrelas",
         "date": "2026-12-29",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -986,7 +1122,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.829 estrelas",
+        "title": "hypit-ai/hypit — 33.860 estrelas",
         "date": "2026-12-30",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1001,28 +1137,10 @@
         "signal_type": "GitHub"
       },
       {
-        "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "category": "trends",
-        "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 382.140 downloads",
-        "date": "2026-12-30",
-        "source": "Hugging Face",
-        "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 32.",
-        "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
-        "tags": [
-          "Hugging Face",
-          "models"
-        ],
-        "credibility": "medium",
-        "deleted": false,
-        "signal_type": "Hugging Face"
-      },
-      {
         "id": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF — 380.646 downloads",
+        "title": "llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF — 403.485 downloads",
         "date": "2026-12-30",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
@@ -1037,10 +1155,28 @@
         "signal_type": "Hugging Face"
       },
       {
+        "id": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
+        "category": "trends",
+        "subcategory": "Modelos e comunidade",
+        "title": "llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF — 386.700 downloads",
+        "date": "2026-12-30",
+        "source": "Hugging Face",
+        "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 32.",
+        "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
+        "tags": [
+          "Hugging Face",
+          "models"
+        ],
+        "credibility": "medium",
+        "deleted": false,
+        "signal_type": "Hugging Face"
+      },
+      {
         "id": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 344.794 downloads",
+        "title": "llm-jp/llm-jp-4-33b-thinking-gguf — 341.537 downloads",
         "date": "2026-12-30",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llm-jp/llm-jp-4-33b-thinking-gguf",
@@ -1058,11 +1194,11 @@
         "id": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
         "category": "trends",
         "subcategory": "Modelos e comunidade",
-        "title": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF — 330.649 downloads",
+        "title": "llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF — 335.803 downloads",
         "date": "2026-12-30",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 452.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 453.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1080,7 +1216,7 @@
         "date": "2026-12-30",
         "source": "Hacker News",
         "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
-        "summary": "Discussão recente com 2 pontos e 0 comentários.",
+        "summary": "Discussão recente com 3 pontos e 0 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1116,7 +1252,7 @@
         "date": "2026-12-29",
         "source": "Hacker News",
         "url": "https://github.com/Ixway-Labs/ixway",
-        "summary": "Discussão recente com 3 pontos e 0 comentários.",
+        "summary": "Discussão recente com 4 pontos e 1 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1152,7 +1288,7 @@
         "date": "2026-12-29",
         "source": "Hacker News",
         "url": "https://github.com/colombo-77/trapman",
-        "summary": "Discussão recente com 87 pontos e 11 comentários.",
+        "summary": "Discussão recente com 149 pontos e 39 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1170,7 +1306,7 @@
         "date": "2026-12-28",
         "source": "Hacker News",
         "url": "https://news.ycombinator.com/item?id=51095705",
-        "summary": "Discussão recente com 8 pontos e 5 comentários.",
+        "summary": "Discussão recente com 8 pontos e 4 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
@@ -1184,7 +1320,7 @@
   },
   "deleted_urls": [],
   "last_update": {
-    "added": 16,
-    "at": "2026-12-30T05:35:26+00:00"
+    "added": 24,
+    "at": "2026-12-30T13:52:49+00:00"
   }
 }
