@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:46:19+00:00",
+  "generated_at": "2027-01-01T23:24:21+00:00",
   "title": "Dashboard de Inteligência Artificial — 20 mai 2026",
   "period": "Papers: últimos 14 dias; notícias e tendências: últimos 7 dias, com coleta em 20/05/2026 às 17:05 BRT",
   "takeaways": [
@@ -1032,7 +1032,7 @@
         "id": "https://github.com/firecrawl/firecrawl",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "firecrawl/firecrawl — 227.907 estrelas",
+        "title": "firecrawl/firecrawl — 228.300 estrelas",
         "date": "2027-01-01",
         "source": "GitHub",
         "url": "https://github.com/firecrawl/firecrawl",
@@ -1050,7 +1050,7 @@
         "id": "https://github.com/DietrichGebert/ponytail",
         "category": "trends",
         "subcategory": "Agentes open-source",
-        "title": "DietrichGebert/ponytail — 223.557 estrelas",
+        "title": "DietrichGebert/ponytail — 223.843 estrelas",
         "date": "2026-12-14",
         "source": "GitHub",
         "url": "https://github.com/DietrichGebert/ponytail",
@@ -1068,7 +1068,7 @@
         "id": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "Ebony-Vinyl/dsh-our-free-model — 104.085 estrelas",
+        "title": "Ebony-Vinyl/dsh-our-free-model — 104.154 estrelas",
         "date": "2027-01-01",
         "source": "GitHub",
         "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
@@ -1086,7 +1086,7 @@
         "id": "https://github.com/wrong-nebula/sculta",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "wrong-nebula/sculta — 43.461 estrelas",
+        "title": "wrong-nebula/sculta — 43.658 estrelas",
         "date": "2026-12-29",
         "source": "GitHub",
         "url": "https://github.com/wrong-nebula/sculta",
@@ -1104,7 +1104,7 @@
         "id": "https://github.com/BigPizzaV3/CodexPlusPlus",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "BigPizzaV3/CodexPlusPlus — 34.044 estrelas",
+        "title": "BigPizzaV3/CodexPlusPlus — 34.046 estrelas",
         "date": "2027-01-01",
         "source": "GitHub",
         "url": "https://github.com/BigPizzaV3/CodexPlusPlus",
@@ -1122,7 +1122,7 @@
         "id": "https://github.com/hypit-ai/hypit",
         "category": "trends",
         "subcategory": "Agentes locais e self-hosted",
-        "title": "hypit-ai/hypit — 33.984 estrelas",
+        "title": "hypit-ai/hypit — 34.003 estrelas",
         "date": "2026-12-31",
         "source": "GitHub",
         "url": "https://github.com/hypit-ai/hypit",
@@ -1144,7 +1144,7 @@
         "date": "2027-01-01",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 244.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 246.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1162,7 +1162,7 @@
         "date": "2027-01-01",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/Qwen3-Coder-Next-Uncensored-Heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 33.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 34.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1180,7 +1180,7 @@
         "date": "2027-01-01",
         "source": "Hugging Face",
         "url": "https://huggingface.co/llmfan46/gemma-4-E4B-it-ultra-uncensored-heretic-GGUF",
-        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 464.",
+        "summary": "Modelo listado entre os mais baixados para a busca LLM; likes: 465.",
         "why_it_matters": "Downloads e likes são sinais de uso comunitário; devem ser lidos como tendência, não como validação técnica completa.",
         "tags": [
           "Hugging Face",
@@ -1209,6 +1209,42 @@
         "signal_type": "Hugging Face"
       },
       {
+        "id": "https://news.ycombinator.com/item?id=51150818",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+        "date": "2027-01-01",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51150818",
+        "summary": "Discussão recente com 5 pontos e 2 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://news.ycombinator.com/item?id=51150064",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+        "date": "2027-01-01",
+        "source": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=51150064",
+        "summary": "Discussão recente com 5 pontos e 7 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
         "id": "https://github.com/wireos-dev/wireos",
         "category": "trends",
         "subcategory": "Discussões de builders",
@@ -1216,13 +1252,31 @@
         "date": "2027-01-01",
         "source": "Hacker News",
         "url": "https://github.com/wireos-dev/wireos",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
+        "summary": "Discussão recente com 2 pontos e 0 comentários.",
         "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
         "tags": [
           "HN",
           "community"
         ],
         "credibility": "low",
+        "deleted": false,
+        "signal_type": "Hacker News"
+      },
+      {
+        "id": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+        "category": "trends",
+        "subcategory": "Discussões de builders",
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "date": "2027-01-01",
+        "source": "Hacker News",
+        "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+        "summary": "Discussão recente com 17 pontos e 0 comentários.",
+        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
+        "tags": [
+          "HN",
+          "community"
+        ],
+        "credibility": "medium",
         "deleted": false,
         "signal_type": "Hacker News"
       },
@@ -1261,66 +1315,12 @@
         "credibility": "low",
         "deleted": false,
         "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://news.ycombinator.com/item?id=51110567",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "To Serve Man: It's a Cookbook",
-        "date": "2026-12-29",
-        "source": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=51110567",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/Ixway-Labs/ixway",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-        "date": "2026-12-29",
-        "source": "Hacker News",
-        "url": "https://github.com/Ixway-Labs/ixway",
-        "summary": "Discussão recente com 7 pontos e 1 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
-      },
-      {
-        "id": "https://github.com/Hankaws/aperture",
-        "category": "trends",
-        "subcategory": "Discussões de builders",
-        "title": "Show HN: Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)",
-        "date": "2026-12-29",
-        "source": "Hacker News",
-        "url": "https://github.com/Hankaws/aperture",
-        "summary": "Discussão recente com 1 pontos e 0 comentários.",
-        "why_it_matters": "HN é útil para captar preocupações e interesses de builders; sinal fraco quando há pouco engajamento.",
-        "tags": [
-          "HN",
-          "community"
-        ],
-        "credibility": "low",
-        "deleted": false,
-        "signal_type": "Hacker News"
       }
     ]
   },
   "deleted_urls": [],
   "last_update": {
     "added": 24,
-    "at": "2027-01-01T14:46:19+00:00"
+    "at": "2027-01-01T23:24:21+00:00"
   }
 }
